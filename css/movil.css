@@ -1,0 +1,146 @@
+@media (max-width: 480px){
+    .ancho {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    header {
+        background-color: #22262a;
+    }
+
+    .contenedor_menu {
+        display: none;
+    }
+
+    .btn_blanco {
+        display: none;
+    }
+
+    .logo_discord {
+        width: 150px;
+    }
+
+    .icono_menu{
+        display: block;
+    }
+
+    .contenedor_main {
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        text-align: center;
+    }
+
+    .contenedor_main_titulo {
+        margin-bottom: 15px;
+    }
+
+    .contenedor_main p {
+        margin-bottom: 20px;
+    }
+
+    .contenedor_main_imagen {
+        width: 400px;
+    }
+
+    .contenedor_main_imagen img {
+        width: 100%;
+    }
+
+    .bg_negro {
+        padding: 40px 0px;
+    }
+
+    .bg_gris {
+        border-radius: 0;
+    }
+
+
+    .contenedor_articulos {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contenedor_articulos_item, .contenedor_articulo_figura, .contenedor_video{
+        padding: 0;
+        margin: 0;
+    }
+
+    .contenedor_articulos_item:nth-child(1) {
+        order: 1;
+        grid-column: 1;
+    }
+
+    .contenedor_articulos_figura:nth-child(2) {
+        order: 3;
+        grid-column: 1;
+
+    }
+
+    .contenedor_articulos_item:nth-child(3) {
+        order: 2;
+        grid-column: 1;
+
+    }
+
+    .contenedor_articulos_item:nth-child(4) {
+       order: 4;
+       grid-column: 1;
+
+    }
+
+    .contenedor_articulos_figura:nth-child(5) {
+       order: 5;
+       grid-column: 1;
+
+    }
+
+    .contenedor_video:nth-child(6) {
+       order: 7;
+       grid-column: 1;
+
+    }
+
+    .contenedor_articulos_item:nth-child(7) {
+        order: 6;
+        grid-column: 1;
+
+    }
+
+
+    .contenedor_video {
+        border:none;
+        width: 100%;
+        border-radius: 30px;
+    }
+
+    .contenedor_video video{
+        width: 100%;
+        border-radius: 30px;
+        display: block;
+    }
+
+
+    .contenedor_negro {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .contenedor_negro_video {
+        width: 100%;
+        border: none;
+        border-radius: 25px;
+    }
+
+    .contenedor_footer {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
